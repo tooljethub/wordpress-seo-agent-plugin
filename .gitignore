@@ -1,0 +1,16 @@
+# Secrets / local config — never commit
+.env
+*.env.*
+wp-config.php
+credentials*
+*secret*
+*.pem
+*.key
+
+# WordPress / build noise
+vendor/
+node_modules/
+*.zip
+.DS_Store
+error_log
+debug.log
