@@ -7,6 +7,8 @@ inside wp-admin and turns findings into an owner-approved fix workflow:
 Built by [ToolJet Hub](https://tooljethub.com) (200+ free calculators — not affiliated
 with the ToolJet low-code platform) and proven on a real 200-tool WordPress site.
 
+If you are looking for a free website SEO audit inside WordPress, an on-page SEO checker, or an SEO technical audit checklist you can act on, this AI SEO tool approach scores the site first and only applies owner-approved fixes. It also covers GEO vs AEO readiness so the same audit prepares pages for AI answers, not only classic search.
+
 ## Why this plugin
 
 Most SEO plugins score one page. This one audits the whole site across the surfaces
