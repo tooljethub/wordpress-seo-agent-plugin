@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SEO AEO GEO Agent
  * Description: Free audit, score and owner-approved fix workflow for SEO, AEO, GEO, AIO and SXO. Backup first, verify after, rollback always.
- * Version: 0.1.0
+ * Version: 0.2.0
  * Author: ToolJet Hub
  * Author URI: https://tooljethub.com
  * License: MIT
@@ -15,13 +15,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SAGA_VERSION', '0.1.0' );
+define( 'SAGA_VERSION', '0.2.0' );
 define( 'SAGA_PATH', plugin_dir_path( __FILE__ ) );
 define( 'SAGA_URL', plugin_dir_url( __FILE__ ) );
 define( 'SAGA_CAPABILITY', 'manage_options' );
 
 require_once SAGA_PATH . 'includes/class-saga-audit.php';
 require_once SAGA_PATH . 'includes/class-saga-backup.php';
+require_once SAGA_PATH . 'includes/class-saga-fixes.php';
 require_once SAGA_PATH . 'includes/class-saga-rest.php';
 require_once SAGA_PATH . 'includes/class-saga-admin.php';
 

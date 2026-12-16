@@ -4,13 +4,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Backup / verify / rollback placeholders.
+ * Backup / verify / rollback for allowlisted fixes.
  * Rule: no fix runs without a dated backup and owner approval.
  * No API keys are stored by this plugin.
  */
 class SAGA_Backup {
 
-	public static function create_backup( $label ) {
+	public static function create_backup( $label, $snapshot = array() ) {
 		$label = sanitize_key( $label );
 		$id    = 'saga_backup_' . gmdate( 'Ymd_His' ) . '_' . $label;
 		$data  = array(
@@ -18,7 +18,8 @@ class SAGA_Backup {
 			'label'      => $label,
 			'settings'   => get_option( 'saga_settings', array() ),
 			'last_scan'  => get_option( 'saga_last_scan', array() ),
-			'note'       => 'Placeholder snapshot. Full file/DB backup via host before real fixes.',
+			'snapshot'   => is_array( $snapshot ) ? $snapshot : array(),
+			'note'       => 'Before-values snapshot for one allowlisted fix. Full file/DB backup via host still recommended.',
 		);
 		update_option( $id, $data, false );
 		return array( 'backup_id' => $id, 'created_at' => $data['created_at'] );
@@ -36,17 +37,43 @@ class SAGA_Backup {
 		if ( isset( $data['settings'] ) ) {
 			update_option( 'saga_settings', $data['settings'], false );
 		}
-		return array( 'rolled_back' => $backup_id );
+		$restored = array();
+		$snapshot = isset( $data['snapshot'] ) && is_array( $data['snapshot'] ) ? $data['snapshot'] : array();
+		$before   = isset( $snapshot['before'] ) && is_array( $snapshot['before'] ) ? $snapshot['before'] : array();
+		// Restore only the allowlisted option keys a fix may have touched.
+		foreach ( array( 'blog_public', 'permalink_structure', 'blogdescription', 'wp_page_for_privacy_policy' ) as $key ) {
+			if ( array_key_exists( $key, $before ) ) {
+				update_option( $key, $before[ $key ] );
+				$restored[] = $key;
+			}
+		}
+		if ( in_array( 'permalink_structure', $restored, true ) ) {
+			flush_rewrite_rules( false );
+		}
+		$trashed = array();
+		$created = isset( $snapshot['created_pages'] ) && is_array( $snapshot['created_pages'] ) ? $snapshot['created_pages'] : array();
+		foreach ( $created as $page_id ) {
+			$page_id = (int) $page_id;
+			// Only trash drafts this plugin created and nobody published.
+			if ( $page_id && 'draft' === get_post_status( $page_id ) && get_post_meta( $page_id, '_saga_created_draft', true ) ) {
+				wp_trash_post( $page_id );
+				$trashed[] = $page_id;
+			}
+		}
+		return array( 'rolled_back' => $backup_id, 'restored_options' => $restored, 'trashed_drafts' => $trashed );
 	}
 
-	public static function fix_issue( $module, $issue ) {
-		// Placeholder: real fixes are added one by one, each with
-		// backup -> approval -> fix -> live verify -> rollback path.
-		return array(
-			'module' => sanitize_key( $module ),
-			'issue'  => sanitize_text_field( $issue ),
-			'status' => 'not_implemented',
-			'note'   => 'Backup and owner approval required before any fix.',
-		);
+	public static function record_created_pages( $backup_id, $page_ids ) {
+		$backup_id = sanitize_key( $backup_id );
+		$data      = get_option( $backup_id, null );
+		if ( is_array( $data ) ) {
+			$data['snapshot']['created_pages'] = array_map( 'intval', (array) $page_ids );
+			update_option( $backup_id, $data, false );
+		}
+	}
+
+	/** Back-compat shim: real fixes live in SAGA_Fixes (allowlist). */
+	public static function fix_issue( $fix_id, $value = '' ) {
+		return SAGA_Fixes::apply( sanitize_key( $fix_id ), $value );
 	}
 }

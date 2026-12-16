@@ -13,3 +13,6 @@
 - Docs: install, score modules, security, publish checklist.
 - Agent skills: wordpress-seo-audit, plugin-safe-fix.
 - `tests/verify.sh` structural + secret-shape verification.
+
+## 0.2.0 — 2026-12-16
+Real safe fixes (allowlist, dry-run, backup-first, confirm, verify, rollback; legal drafts only), heuristic audit checks, issue templates, SVG assets, fix tests.
