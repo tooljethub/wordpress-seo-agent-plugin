@@ -117,3 +117,10 @@ Every task ends with a short honest report: what was done, exact counts (done / 
 - Work never stops before completion: limit/block = immediate report + other parts continue + auto-resume from verified state after reset, without being asked; never invent a stop cause. Quality first, small verified steps.
 - Every run removes errors across Search Console, Hostinger, Bing Webmaster, WordPress and fully optimises technical + on-page + off-page SEO + AEO + GEO (backup, one writer, purge, live-verify; destructive = evidence + owner approval).
 - Testing agent checks point by point live (desktop+mobile); gaps fixed + re-tested; only then final complete report: what was missing / changed / broken / fixed, console+hosting+WordPress errors removed with exact counts, done vs live-verified vs owed separate. Owner-caught mistakes enter rules + testing same day.
+
+## 18. Nonstop work, testing loop & user-language reporting (owner order 2026-12-20)
+- Full method: `docs/nonstop-testing-loop-user-language-2026-12-20.md`. Agent/subagent division stands: every agent splits work into small parts, every part gets its own subagent; professional testing agent is independent of the builders.
+- Work never stops before completion (small parts, quality first); on a limit/block report immediately, keep other parts moving, auto-resume from verified state after reset; never invent a stop cause.
+- Testing loop: after completion, proper point-by-point live testing; anything incomplete -> fix -> test again, repeating check/fix/check until everything is complete, telling the user each time that testing is running again.
+- Final report only when work is complete and testing passes: missing/changed/broken/fixed with exact counts, done vs live-verified vs still-owed separate.
+- Owner communication in the user's own language (Roman Urdu, "aap"); public material English-only.
