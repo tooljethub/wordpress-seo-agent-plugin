@@ -4,7 +4,7 @@ A free, open-source **WordPress SEO plugin** that runs a structured **SEO audit*
 inside wp-admin and turns findings into an owner-approved fix workflow:
 **Run → scan + score report → Fix Now (backup first) → verify live → rollback if needed.**
 
-Built by [ToolJet Hub](https://tooljethub.com) (200+ free calculators — not affiliated
+Built by [ToolJet Hub](https://tooljethub.com) (200 free calculators — not affiliated
 with the ToolJet low-code platform) and proven on a real 200-tool WordPress site.
 
 If you are looking for a free website SEO audit inside WordPress, an on-page SEO checker, or an SEO technical audit checklist you can act on, this AI SEO tool approach scores the site first and only applies owner-approved fixes. It also covers GEO vs AEO readiness so the same audit prepares pages for AI answers, not only classic search.
@@ -97,3 +97,30 @@ MIT © ToolJet Hub. See [LICENSE](LICENSE).
 ## For AI Agents
 
 Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
+
+## Works with Muse, Gemini, Claude & other AI tools
+
+| AI tool | Suitable for | How to use |
+|---|---|---|
+| **Muse (Meta Muse)** | Full workflow: research, small steps, testing, final report | Point Muse to this repo / `AI-RULES.md`, then give one small task |
+| **Google Gemini / Gemini CLI** | Research, drafting, code help, long-context review | Share the repo link or paste `SKILL.md` / `AI-RULES.md` |
+| **Claude / Claude Code** | Agent skills, audits, writing, code changes | Copy a skill folder or reference `SKILL.md` in your prompt |
+| **ChatGPT / Codex** | Planning, code, article and caption drafting | Give the repo URL + the exact file to follow |
+| **Cursor / Windsurf / Muse** | Website & plugin development inside your editor | Open the cloned repo as workspace context |
+| **Perplexity** | Source-backed research before you build | Ask it to summarise the repo, then verify live yourself |
+| **Specialist tools** | WordPress, WooCommerce, Rank Math/Yoast alongside | Use this repo for the plan/checklist, the specialist tool for production |
+
+No lock-in: these are plain Markdown skills, prompts and checklists — any AI that can read files or a URL can follow them. API keys, if a workflow needs one, stay in your own secure storage, never in this repo.
+
+## 60-second quick start
+
+1. Clone or download this repo.
+2. Open `AI-RULES.md` first — small steps, verify live, test, then final report.
+3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
+4. Check the output yourself before publishing anything.
+
+Keywords people search for: WordPress SEO plugin, SEO audit plugin, AEO GEO WordPress, schema checker, internal linking.
+
+If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
+
+Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
