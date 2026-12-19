@@ -4,8 +4,8 @@ A free, open-source **WordPress SEO plugin** that runs a structured **SEO audit*
 inside wp-admin and turns findings into an owner-approved fix workflow:
 **Run → scan + score report → Fix Now (backup first) → verify live → rollback if needed.**
 
-Built by [ToolJet Hub](https://tooljethub.com) (200 free calculators — not affiliated
-with the ToolJet low-code platform) and proven on a real 200-tool WordPress site.
+Built by [ToolJet Hub](https://tooljethub.com) (200+ free calculators — not affiliated
+with the ToolJet low-code platform) and proven on a real 200+ tool WordPress site.
 
 If you are looking for a free website SEO audit inside WordPress, an on-page SEO checker, or an SEO technical audit checklist you can act on, this AI SEO tool approach scores the site first and only applies owner-approved fixes. It also covers GEO vs AEO readiness so the same audit prepares pages for AI answers, not only classic search.
 
@@ -83,6 +83,10 @@ The full skill/role library (SEO/AEO/GEO/AIO/SXO skills, article writing, intern
 linking, verified free APIs) lives in the main repository:
 **seo-aeo-geo-agent-skills** by ToolJet Hub.
 
+## 36 tricks + agent team
+
+All 36 owner-approved WordPress SEO tricks (Google 1–20, YouTube 21–36), keyword families, the agent + subagent team division, no-stop rule, professional testing and the final complete report (Search Console / Hostinger / Bing / WordPress errors, technical + on-page + off-page SEO + AEO + GEO): [docs/wordpress-36-tricks-agent-team-2026-12-20.md](docs/wordpress-36-tricks-agent-team-2026-12-20.md).
+
 ## Honest limits
 
 - Scores are diagnostic, not a ranking guarantee. Indexing and ranking are Google's decision.
@@ -119,8 +123,8 @@ No lock-in: these are plain Markdown skills, prompts and checklists — any AI t
 3. Give your AI one prompt: *"Read AI-RULES.md and README.md, do only step 1, show proof, then stop and report."*
 4. Check the output yourself before publishing anything.
 
-Keywords people search for: WordPress SEO plugin, SEO audit plugin, AEO GEO WordPress, schema checker, internal linking.
+Keywords people search for: WordPress SEO plugin, WordPress SEO settings, Rank Math settings, Yoast SEO settings, SEO audit plugin, technical SEO audit, WordPress sitemap, robots.txt, canonical URL, permalink settings, noindex, schema markup, rich results test, internal linking, orphan pages, Core Web Vitals, AEO GEO WordPress, llms.txt, IndexNow, AI visibility, Google Search Console errors, Bing Webmaster Tools. Full set: [36 tricks, keywords & agent team](docs/wordpress-36-tricks-agent-team-2026-12-20.md).
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
