@@ -93,3 +93,7 @@ linking, verified free APIs) lives in the main repository:
 ## License
 
 MIT © ToolJet Hub. See [LICENSE](LICENSE).
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
