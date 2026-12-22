@@ -50,6 +50,13 @@ a human-readable fix for every failure. Details: [docs/score-modules.md](docs/sc
 - Database access uses prepared queries only.
 - Full details: [docs/security.md](docs/security.md).
 
+## Performance budget
+
+No animation library ships in this plugin, and it enqueues nothing on
+visitor-facing pages. Admin feedback, if any, is CSS-only micro-interactions
+that respect `prefers-reduced-motion`. An SEO tool must not hurt the LCP/CLS
+it reports on. Full rule: [docs/performance-budget.md](docs/performance-budget.md).
+
 ## Install
 
 1. Copy `plugin/seo-aeo-geo-agent/` into `wp-content/plugins/`.

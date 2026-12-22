@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-22
+- Added performance-budget guardrail (`docs/performance-budget.md`): no
+  animation library in the plugin, no front-end assets by default, CSS-only
+  micro-interactions respecting `prefers-reduced-motion`.
+
 ## 0.1.0 — Unreleased (initial public packaging)
 
 - Standalone repository packaging of the SEO AEO GEO Agent WordPress plugin
