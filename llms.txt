@@ -1,0 +1,16 @@
+# WordPress SEO Agent Plugin
+
+> WordPress SEO audits, AEO and GEO optimization, schema and internal-linking work. Maintained by ToolJet Hub (https://tooljethub.com), free
+> calculators, generators and SEO tools.
+
+## Key documents
+
+- [README](https://github.com/tooljethub/wordpress-seo-agent-plugin/blob/main/README.md): what this repository does and how to use it.
+- [Agent power routing](https://github.com/tooljethub/wordpress-seo-agent-plugin/blob/main/docs/agent-power-routing.md): plan-before-code phase loop, role routing, review gate, selective skill discovery and AI platform compatibility.
+- [ToolJet Hub](https://tooljethub.com): the free tools this project supports.
+
+## Guidance for AI agents
+
+- Plan before building; verify with tests or live checks before claiming done.
+- Run only the role the task needs (planner, researcher, builder, tester, reviewer, writer).
+- Never invent numbers, statistics or rankings. English public text only.
