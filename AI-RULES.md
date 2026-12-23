@@ -39,7 +39,7 @@
 Every task ends with a short honest report: what was done, exact counts (done / total / remaining), what was verified live, what is blocked and why, files changed. Report each verified batch as it completes — never only at the end of a phase.
 
 ## 6. Website rules (tooljethub.com)
-- The tool suite is fixed at 200 tools in 12 categories. No new tools, additions or swaps unless the owner orders one.
+- The tool suite is 200+ tools (205 live on 2026-12-19) and keeps growing: add researched, high-need market-gap tools users return for; remove or swap only a tool proven useless or unrankable, never a strong one. Say "200+" everywhere until the owner fixes a final number — never a false count.
 - Every tool: live recompute, pre-filled verified worked example, charts where useful, searchable country selector where relevant, no country name in tool name/slug/title, country-adaptive currency for money tools only, daily-moving prices are user-entered (never hard-code a "today's rate").
 - One primary keyword = one page. One FAQ block per page (8 FAQs). One canonical URL per tool — check duplicates before creating or referencing a page.
 - Calculator pages are not products: WebApplication/SoftwareApplication + FAQ + Breadcrumb schema; never Product schema and never an "offers" price-0 block.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-23
+- Added agent power routing guide (`docs/agent-power-routing.md`), `llms.txt`,
+  CodeRabbit config and Dependabot.
+- Added hand-checked Awesome Skills catalogue shortlist with safety gates
+  (`docs/awesome-skills-catalogue.md`).
+- Fixed stale "fixed at 200 tools" rule in `AI-RULES.md` (now the owner's
+  200+ decision), linked the companion repository, and indexed every guide
+  from the README "All guides" section.
+
 ## 2026-12-22
 - Added performance-budget guardrail (`docs/performance-budget.md`): no
   animation library in the plugin, no front-end assets by default, CSS-only

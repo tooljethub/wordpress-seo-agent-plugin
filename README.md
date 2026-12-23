@@ -88,7 +88,7 @@ Every route has a `permission_callback` requiring `manage_options`.
 
 The full skill/role library (SEO/AEO/GEO/AIO/SXO skills, article writing, internal
 linking, verified free APIs) lives in the main repository:
-**seo-aeo-geo-agent-skills** by ToolJet Hub.
+[**seo-aeo-geo-agent-skills**](https://github.com/tooljethub/seo-aeo-geo-agent-skills) by ToolJet Hub.
 
 ## 36 tricks + agent team
 
@@ -109,6 +109,22 @@ loop (Discuss → Plan → Execute → Verify → Ship), role table, full-power
 option menu, review gate, selective skill rule and honest AI platform
 compatibility (Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex,
 GitHub Copilot, Windsurf). Machine-readable summary: [llms.txt](llms.txt).
+
+## All guides
+
+- [Install](docs/install.md)
+- [Score modules](docs/score-modules.md)
+- [Security](docs/security.md)
+- [Safe fixes](docs/safe-fixes.md)
+- [Publish checklist](docs/publish-checklist.md)
+- [Performance budget](docs/performance-budget.md)
+- [Compatibility and growth](docs/compatibility-and-growth.md)
+- [GSC long-tail regex strict rule](docs/gsc-long-tail-regex-strict-rule.md)
+- [GSC filters and competitor-gap strict rule](docs/gsc-filters-competitor-gap-strict-rule.md)
+- [WordPress 36 tricks and agent team](docs/wordpress-36-tricks-agent-team-2026-12-20.md)
+- [Nonstop work, testing loop and user-language reporting](docs/nonstop-testing-loop-user-language-2026-12-20.md)
+- [Agent power routing](docs/agent-power-routing.md)
+- [Awesome Skills catalogue shortlist](docs/awesome-skills-catalogue.md)
 
 ## License
 
